@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patyczak vs. Cele - 2D</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <div>Ruch: strzałki</div>
+        <div>Strzał: spacja</div>
+      </header>
+      <div class="game-stage">
+        <canvas id="game" aria-label="Gra patyczak 2D" role="img"></canvas>
+        <div class="start-overlay" id="startOverlay">
+          <div class="start-card">
+            <h1>Włącz grę</h1>
+            <p>Poruszaj się strzałkami i strzelaj spacją.</p>
+            <button type="button" id="startButton">Start</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
